@@ -361,7 +361,8 @@
  {"key": "Wither", "arts": ["Wither"], "qtype": "experiment", "q": "My blast-proof obsidian wall suddenly shattered into floating items.", "title": "Why obsidian shattered against the wither", "vid": "oLP9O60sHYw", "ts": 1798762020, "up": 1798740049, "slot": "2027-01-01T00:07:00Z"},
  {"key": "Sculk Sensor", "arts": ["Sculk Sensor"], "qtype": "anomaly", "q": "An anvil crashed violently beside an active sensor, yet the tendrils stayed [frozen].", "title": "How a wool block silences falling anvils", "vid": "t2pA38bflzM", "ts": 1798765620, "up": 1798740747, "slot": "2027-01-01T01:07:00Z"},
  {"key": "Giant", "arts": ["Giant"], "qtype": "lost", "q": "A twelve-block tall zombie stared past me, taking hits while remaining completely [paralyzed].", "title": "Why is this giant zombie completely frozen?", "vid": "wE-yDrEWzuI", "ts": 1798783620, "up": 1798741379, "slot": "2027-01-01T06:07:00Z"},
- {"key": "Warden", "arts": ["Warden"], "qtype": "challenge", "q": "Four shrieker screams echoed in total darkness, yet its sonic boom [missed].", "title": "Why did the warden completely miss me", "vid": "_x4nr6GPT1g", "ts": 1798787220, "up": 1798742697, "slot": "2027-01-01T07:07:00Z"}
+ {"key": "Warden", "arts": ["Warden"], "qtype": "challenge", "q": "Four shrieker screams echoed in total darkness, yet its sonic boom [missed].", "title": "Why did the warden completely miss me", "vid": "_x4nr6GPT1g", "ts": 1798787220, "up": 1798742697, "slot": "2027-01-01T07:07:00Z"},
+ {"key": "Mace", "arts": ["Mace"], "qtype": "challenge", "q": "I plummeted hundreds of blocks, but striking a tiny mob erased all terminal damage.", "title": "Surviving terminal velocity with a mace", "vid": "z8iyhY5CXYc", "ts": 1798844820, "up": 1798825731, "slot": "2027-01-01T23:07:00Z", "comment_q": "Have you ever pulled off this clutch save?"}
 ],
 "clips": {
  "clip000.mp4": {"w": 1280, "h": 720, "d": 15.0, "br": 0.382, "mo": 0.135, "tags": ["build", "forest"], "ok": true, "tagged": true},
